@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./images/profile.jpg" alt="郝帅" width="168" />
   <h1>郝帅 | Sergio Termann</h1>
-  <p><strong>算法工程师 · 大模型 Agent 后训练 · 多模态强化学习 · 多智能体强化学习</strong></p>
+  <p><strong>Agentic RL 工程师 · 多模态强化学习 · 多智能体强化学习</strong></p>
   <p>北京航空航天大学博士研究生 · 曾任联合创始人、AI Team Lead</p>
   <p>
     <a href="mailto:by2203054@buaa.edu.cn">邮箱</a> · 中国北京 ·
@@ -13,9 +13,9 @@
 
 ## 核心定位
 
-我围绕“问题定义、数据构造、模型后训练、离线评测、在线推理、指标回流”闭环构建学习型 Agent。当前主线聚焦 **Agentic RL 后训练、Coding Agent 过程价值模型、多模态 RL、多智能体强化学习，以及生产级推理系统**。
+我围绕“问题定义、数据构造、RL 训练、离线评测、在线推理、指标回流”闭环构建学习型 Agent。当前主线聚焦 **Agentic RL、Coding Agent 过程价值模型、多模态 RL、多智能体强化学习，以及生产级推理系统**。
 
-我在北京航空航天大学攻读博士，曾在北京风起时域科技负责生产级智能运维 Agent 的架构、数据、训练、部署与交付。求职目标：**北京的大模型 Agent 后训练算法实习，每周 5 天、持续 6 个月**。
+我在北京航空航天大学攻读博士，曾在北京风起时域科技负责生产级智能运维 Agent 的架构、数据、训练、部署与交付。求职目标：**北京的 Agentic RL 工程师实习，每周 5 天、持续 6 个月**。
 
 ## 关键结果
 
@@ -29,7 +29,7 @@
 
 ## 技术方向
 
-- **大模型后训练：** RLVR / GRPO、SFT、LoRA、奖励设计、PRM / PVM、Best-of-N、拒绝采样微调
+- **RL 与模型训练：** RLVR / GRPO、SFT、LoRA、奖励设计、PRM / PVM、Best-of-N、拒绝采样微调
 - **Agent 系统：** Planner–Executor、混合 RAG、Function Calling、失败样本回流、SWE-bench-Lite 评测
 - **强化学习：** PPO、SAC、GAIL、多智能体 RL、集合级 RL、Ray / RLlib、Isaac Sim / Isaac Lab
 - **推理与基础设施：** vLLM、张量并行、GPU 集群、TRL
@@ -99,5 +99,5 @@
 - **北京理工大学**，光电学院，本科，2014.09 – 2018.06；优秀毕业论文、校级科技竞赛一等奖三项（第一作者）
 
 <div align="center">
-  <sub>关注大模型 Agent、RL 后训练、过程价值建模、多模态 RL 与生产级推理系统。</sub>
+  <sub>关注大模型 Agent、Agentic RL、过程价值建模、多模态 RL 与生产级推理系统。</sub>
 </div>

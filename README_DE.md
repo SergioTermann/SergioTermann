@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./images/profile.jpg" alt="Porträt von Shuai Hao" width="128">
   <h1>Shuai Hao · Sergio Termann</h1>
-  <p><strong>Doktorand an der Beihang-Universität · Nachtraining von LLM-Agenten und multimodales verstärkendes Lernen</strong></p>
+  <p><strong>Doktorand an der Beihang-Universität · Agentic RL und multimodales verstärkendes Lernen</strong></p>
   <p>
     <a href="mailto:by2203054@buaa.edu.cn">E-Mail</a> ·
     <a href="https://github.com/SergioTermann?tab=repositories">Quellcode</a> ·
@@ -12,7 +12,7 @@
 
 Ich erforsche Präfix-Wertmodelle für Programmieragenten, die Aufgaben über viele Schritte hinweg bearbeiten, sowie verstärkendes Lernen auf Mengenebene für Bild-Sprach-Modelle. Zuvor war ich Mitgründer, Partner und KI-Teamleiter bei Beijing Fengqi Shiyu Technology. Dort leitete ich die Entwicklung, das Training und die Einführung eines Agenten für den IT-Betrieb.
 
-Ich suche in Peking ein sechsmonatiges Praktikum im Nachtraining von LLM-Agenten und bin fünf Tage pro Woche verfügbar.
+Ich suche in Peking ein sechsmonatiges Praktikum als Agentic-RL-Ingenieur und bin fünf Tage pro Woche verfügbar.
 
 ## Ausgewählte Arbeiten
 

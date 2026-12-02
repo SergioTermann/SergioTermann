@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./images/profile.jpg" alt="Portrait of Shuai Hao" width="128">
   <h1>Shuai Hao · Sergio Termann</h1>
-  <p><strong>PhD Candidate at Beihang University · LLM Agent Post-Training and Multimodal Reinforcement Learning</strong></p>
+  <p><strong>PhD Candidate at Beihang University · Agentic RL and Multimodal Reinforcement Learning</strong></p>
   <p>
     <a href="mailto:by2203054@buaa.edu.cn">Email</a> ·
     <a href="https://github.com/SergioTermann?tab=repositories">Repositories</a> ·
@@ -12,7 +12,7 @@
 
 I study prefix value models for long-horizon coding agents and set-level reinforcement learning for vision–language models. Previously, I was a co-founder, partner, and AI team lead at Beijing Fengqi Shiyu Technology, where I led the architecture, training, and deployment of a production IT operations agent.
 
-I am seeking an LLM agent post-training internship in Beijing and can work five days per week for six months.
+I am seeking an Agentic RL engineering internship in Beijing and can work five days per week for six months.
 
 ## Selected Work
 
