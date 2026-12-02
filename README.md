@@ -10,7 +10,7 @@
   </p>
 </div>
 
-I study prefix value models for long-horizon coding agents and set-level reinforcement learning for vision–language models. Previously, I was a partner and AI team lead at Beijing Fengqi Shiyu Technology, where I led the architecture, training, and deployment of a production IT operations agent.
+I study prefix value models for long-horizon coding agents and set-level reinforcement learning for vision–language models. Previously, I was a co-founder, partner, and AI team lead at Beijing Fengqi Shiyu Technology, where I led the architecture, training, and deployment of a production IT operations agent.
 
 I am seeking an LLM agent post-training internship in Beijing and can work five days per week for six months.
 
@@ -30,7 +30,7 @@ I independently developed a prefix value model that learns from final task outco
 
 ### Production IT Operations Agent
 
-**Beijing Fengqi Shiyu Technology · Former AI Team Lead · Sep 2024–Oct 2026**
+**Beijing Fengqi Shiyu Technology · Former Co-founder & AI Team Lead · Sep 2024–Oct 2026**
 
 I led the Planner–Executor architecture, hybrid retrieval, tool calling, and feedback from failed cases. I used TRL and vLLM to post-train Qwen3-8B with LoRA and GRPO. Field-level rewards and sample filtering raised the slot extraction score from 0.914 to 0.961. In production, **ticket closure improved by 12.4%**, and the tool hallucination rate fell from 6.8% to 2.9%.
 

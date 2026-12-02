@@ -2,7 +2,7 @@
   <img src="./images/profile.jpg" alt="郝帅" width="168" />
   <h1>郝帅 | Sergio Termann</h1>
   <p><strong>算法工程师 · 大模型 Agent 后训练 · 多模态强化学习 · 多智能体强化学习</strong></p>
-  <p>北京航空航天大学博士研究生 · 曾任 AI Team Lead</p>
+  <p>北京航空航天大学博士研究生 · 曾任联合创始人、AI Team Lead</p>
   <p>
     <a href="mailto:by2203054@buaa.edu.cn">邮箱</a> · 中国北京 ·
     <a href="https://sergiotermann.github.io/SergioTermann/">个人主页</a> ·
@@ -55,7 +55,7 @@
 
 ### 智能运维 Agent · 北京风起时域科技 · 2024.09 – 2026.10
 
-**曾任合伙人 / AI Team Lead / 项目 Owner**
+**曾任联合创始人、合伙人 / AI Team Lead / 项目 Owner**
 
 - 从 0 到 1 统筹 Agent 架构、数据、训练、部署与交付：Planner–Executor、混合 RAG、Function Calling 与失败样本自动回流。
 - 基于 TRL `GRPOTrainer` + vLLM 对 Qwen3-8B 进行 LoRA 训练，设计字段级奖励、中英等价判定、数据质量门禁、DAPO 动态采样与 SFT→GRPO 课程。

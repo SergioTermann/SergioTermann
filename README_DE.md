@@ -10,7 +10,7 @@
   </p>
 </div>
 
-Ich erforsche Präfix-Wertmodelle für Programmieragenten, die Aufgaben über viele Schritte hinweg bearbeiten, sowie verstärkendes Lernen auf Mengenebene für Bild-Sprach-Modelle. Zuvor war ich Partner und KI-Teamleiter bei Beijing Fengqi Shiyu Technology. Dort leitete ich die Entwicklung, das Training und die Einführung eines Agenten für den IT-Betrieb.
+Ich erforsche Präfix-Wertmodelle für Programmieragenten, die Aufgaben über viele Schritte hinweg bearbeiten, sowie verstärkendes Lernen auf Mengenebene für Bild-Sprach-Modelle. Zuvor war ich Mitgründer, Partner und KI-Teamleiter bei Beijing Fengqi Shiyu Technology. Dort leitete ich die Entwicklung, das Training und die Einführung eines Agenten für den IT-Betrieb.
 
 Ich suche in Peking ein sechsmonatiges Praktikum im Nachtraining von LLM-Agenten und bin fünf Tage pro Woche verfügbar.
 
@@ -30,7 +30,7 @@ Ich entwickelte eigenständig ein Präfix-Wertmodell, das anhand des endgültige
 
 ### Agent für den IT-Betrieb
 
-**Beijing Fengqi Shiyu Technology · Ehemaliger KI-Teamleiter · Sep. 2024–Okt. 2026**
+**Beijing Fengqi Shiyu Technology · Ehemaliger Mitgründer & KI-Teamleiter · Sep. 2024–Okt. 2026**
 
 Ich leitete die Entwicklung der Architektur für Planung und Ausführung, der hybriden Suche, der Werkzeugaufrufe und der Rückführung fehlgeschlagener Fälle in den Trainingsprozess. Mit TRL und vLLM trainierte ich Qwen3-8B mit LoRA und GRPO nach. Feldbezogene Belohnungen und die Auswahl geeigneter Trainingsbeispiele steigerten den Messwert für die Feldextraktion von 0,914 auf 0,961. Im laufenden Betrieb stieg die **Abschlussquote der Tickets um 12,4 %**. Die Rate halluzinierter Werkzeugaufrufe sank von 6,8 % auf 2,9 %.
 
