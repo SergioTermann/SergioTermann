@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>郝帅 - 简历</title>
+<style>
+  @page { size: A4; margin: 6mm 0 7mm 0; }
+  @font-face { font-family:"HS Noto SC"; src:url("HS-Regular.ttf"); font-weight:400; }
+  @font-face { font-family:"HS Noto SC"; src:url("HS-Bold.ttf"); font-weight:700; }
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  .page {
+    width: 210mm; box-sizing: border-box;
+    padding: 0 12mm 4mm 12mm;
+    font-family: "HS Noto SC", "PingFang SC", sans-serif;
+    color: #1a1a1a; font-size: 9.2pt; line-height: 1.46;
+  }
+  /* ===== 头部 ===== */
+  .header { border-bottom: 2.2pt solid #1a1a1a; padding-bottom: 2.2mm; }
+  .name { font-family: "Songti SC", "STSong", serif; font-size: 26pt; font-weight: 700; letter-spacing: 7pt; text-indent: 7pt; color: #17354d; line-height: 1.25; }
+  .header-grid { position:relative; display:flex; justify-content:center; align-items:center; min-height:26mm; }
+  .header-grid > div:first-child { position:absolute; left:0; top:50%; transform:translateY(-50%); }
+  .header-grid > div:last-child { position:absolute; right:0; top:0; }
+  .header .contact { text-align:center; margin-top:2mm; }
+  .contact a { color:#0f4c81; text-decoration:none; }
+  .univ-logo { width:36mm; height:auto; display:block; }
+  .identity { text-align:center; }
+  .identity .name { margin-bottom: 1.5mm; }
+  .github-link { color: #0f4c81; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .click-hint { margin-left: 1.5mm; color: #c2410c; font-weight: 700; white-space: nowrap; }
+  .header-objective { margin-top: 1.2mm; color: #444; font-size: 9pt; line-height: 1.35; text-align: center; }
+  .header-objective b { color: #0f4c81; }
+  .profile-photo { width:19mm; height:25.3mm; object-fit:cover; display:block; margin-left:auto; border:0.6pt solid #d7e1eb; border-radius:1mm; }
+  .contact { display:block; margin-top:1mm; font-size:8.3pt; color:#444; white-space:nowrap; }
+  .contact .sep { color: #bbb; margin: 0 0.8mm; }
+  /* ===== 区块 ===== */
+  .section { margin-top: 2.2mm; }
+
+  .section-title { break-after: avoid; font-size: 11.5pt; font-weight: 700; color: #0f4c81;
+    border-bottom: 0.8pt solid #0f4c81; padding-bottom: 0.5mm; margin-bottom: 1.2mm;
+    letter-spacing: 1pt;
+  }
+  .section-summary { margin: 0 0 1.2mm; font-size: 9.2pt; text-align: justify; }
+  /* ===== 求职目标 ===== */
+  .objective { font-size: 9.5pt; text-align: justify; }
+  .objective b { color: #0f4c81; }
+  /* ===== 教育 ===== */
+  .edu-row { display: flex; justify-content: space-between; margin-bottom: 1.2mm; }
+  .edu-school { font-weight: 700; font-size: 10.2pt; }
+  .edu-school span { font-weight: 400; color: #444; }
+  .edu-note { font-size: 8.8pt; color: #555; white-space: nowrap; }
+  /* ===== 经历条目 ===== */
+  .entry { margin-bottom: 2.5mm; }
+  .entry.breakable { break-inside: auto; page-break-inside: auto; }
+  .entry li { break-inside: avoid; page-break-inside: avoid; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    background: #f2f5f9; padding: 1mm 2.5mm; border-radius: 1mm;
+  }
+  .entry-org { font-size: 10.5pt; font-weight: 700; }
+  .entry-org .role { font-weight: 400; color: #0f4c81; }
+  .entry-date { font-size: 8.8pt; color: #666; white-space: nowrap; }
+  .entry-sub { font-size: 9.5pt; font-weight: 700; margin-top: 0.8mm;
+               padding-left: 2.5mm; border-left: 2pt solid #6f9ec9; }
+  .entry-sub .tag { font-weight: 400; color: #555; }
+  .block-label { font-weight: 700; color: #0f4c81; }
+  .entry p { margin: 0.4mm 0; text-align: justify; }
+  .entry ul { margin: 0.6mm 0 0 0; padding-left: 5mm; }
+  .entry li { margin-bottom: 0.45mm; text-align: justify; }
+  .metric { font-weight: 700; background: #eaf2fa; padding: 0 1pt; border-radius: 1pt; }
+  .bg-line { color: #444; padding-left: 2.5mm; border-left: 2pt solid #dbe5f0; }
+  /* ===== 论文 ===== */
+  .paper { margin-bottom: 1.1mm; text-align: justify; }
+  .paper a { color: #0f4c81; text-decoration: none; }
+  .venue { font-weight: 700; color: #0f4c81; }
+  /* ===== 技能 ===== */
+  .skill-row { display: flex; margin-bottom: 0.6mm; align-items: center; }
+  .skill-cat { flex: 0 0 40mm; }
+  .skill-cat span { display: block; width: 30mm; margin: 0 auto;
+               font-weight: 700; color: #0f4c81; font-size: 9pt; white-space: nowrap; text-align: center;
+               background: #eaf2fa; border: 0.5pt solid #bcd2ea; border-left: 2.2pt solid #0f4c81;
+               padding: 0.6mm 3mm; border-radius: 1mm; }
+  .skill-val { flex: 1; padding-left: 2mm; text-align: justify; }
+
+  .entry-head { break-after: avoid; }
+  .entry-sub { break-after: avoid; }
+  .page-two { break-before: page; }
+  .skill-row, .paper { break-inside: avoid; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ============ 头部 ============ -->
+  <div class="header">
+      <div class="header-grid">
+      <div><img class="univ-logo" src="images/buaa_name_blue.png" alt="北京航空航天大学"></div>
+      <div class="identity">
+        <div class="name">郝帅</div>
+        <a class="github-link" href="https://github.com/SergioTermann">GitHub：github.com/SergioTermann</a>
+
+      </div>
+      <div><img class="profile-photo" src="images/profile.jpg" alt="郝帅寸照"></div>
+    </div>
+    <span class="contact">130-1101-0011 <span class="sep">｜</span> <a href="mailto:by2203054@buaa.edu.cn">by2203054@buaa.edu.cn</a> <span class="sep">｜</span> 北京市海淀区 <span class="sep">｜</span> 可实习：一周 5 天 · 6 个月</span>
+    <div class="header-objective"><b>求职目标：</b>Agentic RL 工程师 · 北京</div>
+  </div>
+
+  <!-- ============ 教育背景 ============ -->
+  <div class="section">
+    <div class="section-title">教育背景</div>
+    <div class="edu-row">
+      <div class="edu-school">北京航空航天大学 <span>｜ 自动化科学与电气工程学院 · 博士在读 · 研究方向：强化学习、Agentic RL</span></div>
+      <div class="edu-note">2022.09 – 至今</div>
+    </div>
+    <div class="edu-row">
+      <div class="edu-school">北京航空航天大学 <span>｜ 软件学院 · 硕士 · 北京市优秀毕业生、北航优秀研究生</span></div>
+      <div class="edu-note">2019.09 – 2021.12</div>
+    </div>
+    <div class="edu-row" style="margin-bottom:0.4mm;">
+      <div class="edu-school">北京理工大学 <span>｜ 光电学院 · 本科（优秀毕业论文） · 校级科技竞赛一等奖三项（第一完成人）</span></div>
+      <div class="edu-note">2014.09 – 2018.06</div>
+    </div>
+  </div>
+
+  <!-- ============ 实习与项目经历 ============ -->
+  <div class="section">
+    <div class="section-title">实习与项目经历</div>
+
+    <!-- ICML 多模态大模型论文工作置顶 -->
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-org">多模态大模型强化学习 <span class="role">｜ ICML 2026 · 学生一作</span></div>
+        <div class="entry-date">2025 – 2026</div>
+      </div>
+      <div class="entry-sub">Geo-RL：长文本图像描述的集合级强化学习 <span class="tag">｜ Escaping the Likelihood Trap</span></div>
+<p><span class="block-label">研究问题：</span>VLM 多次生成仍重复主体、遗漏细节（“似然陷阱”）；负责 Geo-RL 方法建模、奖励设计与实验验证，用集合级 RL 让多条描述覆盖互补语义并保持视觉忠实</p>
+<ul>
+<li><b>集合级奖励：</b>在冻结语义空间构建 CLIP 质量加权的 RBF-DPP 核，以 log-det 奖励衡量集合语义覆盖；结合近重复惩罚、图文对齐与物体幻觉惩罚，在 KL 约束下进行 PPO 训练</li>
+<li><b>信用分配：</b>采用 leave-one-out 边际奖励，将集合收益分配到单条描述；利用闭式解和单次 Cholesky 分解计算全部样本贡献，避免逐样本重复求行列式；完成奖励组件消融及 7B / 13B / 34B 规模验证</li>
+<li><b>实验效果：</b>在 DeCapBench 上，相较 LLaVA-1.5 7B MLE 基线，<span class="metric">Distinct-2 0.66→0.84、语义体积 SVS 2.20→3.55</span>；<span class="metric">CLIPScore 0.74→0.81、物体幻觉率 8.3%→7.1%</span>，兼顾描述多样性与视觉忠实度</li>
+</ul>
+    </div>
+
+    <!-- TNNLS 大模型工作置顶 -->
+    <div class="entry breakable">
+      <div class="entry-head">
+        <div class="entry-org">Coding Agent 奖励建模与评测 <span class="role">｜ TNNLS Under Review · 独立完成</span></div>
+        <div class="entry-date">2026 – 至今</div>
+      </div>
+      <div class="entry-sub">PVM：终局监督的前缀价值模型 <span class="tag">｜ Best-of-N 选择 · 推理早停 · SWE-bench-Lite</span></div>
+<p><span class="block-label">核心思路：</span>仅用终局成败监督中间状态的成功概率预测，支撑长链路 Coding Agent 的候选选择与推理早停；算法、数据、实验系统与论文均独立完成</p>
+<ul>
+<li><b>价值建模：</b>结合 MC 回报与进度奖励训练 PVM；在信息预算对齐实验（20 个独立闭环 × 5 随机种子 × 4 档链路长度）中，<span class="metric">选择性能 0.926±0.049</span>，接近 verifier oracle 0.931，高于多数投票 0.826 与轨迹级 PRM 0.901，无额外测试执行开销</li>
+<li><b>推理效率：</b>按 PVM 阈值提前终止低成功概率轨迹，<span class="metric">节省约 15% 端到端推理算力，精度近零损失</span>；结局可预测性 AUC 随推理轮次由 0.73 升至 0.95</li>
+<li><b>微调与验证：</b>LoRA 拒绝采样微调将<span class="metric">单次修复成功率由 0.375 提升至 0.800</span>；在 SWE-bench-Lite 上开展 Qwen2.5-Coder 7B–72B 与跨模型家族验证，采用配对统计检验</li>
+<li><b>实验工程：</b>基于 vLLM 完成大规模轨迹采集与张量并行推理，在双卡 48GB 环境开展 72B 模型评测；构建可复现实验系统并开源工件</li>
+</ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-org">北京风起时域科技有限公司 <span class="role">｜ 联合创始人 · AI 技术负责人</span></div>
+        <div class="entry-date">2024.09 – 2026.10</div>
+      </div>
+      <div class="entry-sub">从 0 到 1 独立构建智能运维 Agent 系统 <span class="tag">｜ 一人完成架构 / 数据 / 训练 / 部署，顺利交付上线</span></div>
+<p><span class="block-label">独立构建：</span>从零搭建公司 AI 技术体系，独自完成架构、数据、RL 训练、评测与部署，项目顺利交付上线并支撑融资</p>
+<p><span class="block-label">交付成果：</span><span class="metric">工单闭环率 +12.4%、首修成功率 +8.7%、自助诊断闭环率 +18.5%</span>；<span class="metric">工具调用幻觉率 6.8%→2.9%</span></p>
+<ul>
+<li><b>GRPO 与奖励治理：</b>基于 TRL GRPOTrainer + vLLM 对 Qwen3-8B 进行 LoRA 训练；设计字段级奖励、中英等价判定与逐样本归因，修复奖励误判并过滤训练数据（9215→2310）；<span class="metric">槽位提取指标 0.914→0.961</span>，跨品牌混淆命中由 6 条降至 2 条</li>
+<li><b>训练流程：</b>将易变知识外置到结构化检索，模型聚焦消歧、槽位提取与拒答；设计数据质量门禁、DAPO 动态采样与 SFT→GRPO 课程，<span class="metric">迭代周期由 1–2 天缩短至半天以内</span></li>
+<li><b>Agent 与部署：</b>从零搭建 Planner–Executor、混合 RAG 与 Function Calling 工具层，建立失败样本回流流程；基于 vLLM 与 GPU 集群完成本地化部署与推理优化，实现生产环境顺利交付</li>
+<li><b>技术规划与融资：</b>制定技术路线与里程碑，把控上线质量，并向投资人汇报；项目获<b>清华力合</b>天使轮投资</li>
+</ul>
+    </div>
+
+    <div class="entry breakable">
+      <div class="entry-head">
+        <div class="entry-org">航天科工集团智能研究院 <span class="role">｜ 算法实习生</span></div>
+        <div class="entry-date">2024.01 – 2025.03</div>
+      </div>
+      <div class="entry-sub">多智能体强化学习与仿真训练平台 <span class="tag">｜ 独立负责仿真环境、专家数据与训练评测</span></div>
+<ul>
+<li><b>模仿学习与 RL：</b>设计 26 维状态→5 维动作映射，采集 2.7 小时（约 10 万时间步）专家演示，以 GAIL 冷启动、PPO 微调；<span class="metric">击杀率较 SOTA 提升 2.3 倍，交战耗时缩短 30%</span>；相关成果获 IEEE Systems, Man, and Cybernetics Magazine 录用（第一作者）</li>
+<li><b>训练平台：</b>基于 Harfang 3D / DogFight 搭建人机混合空战平台，封装 Gym 环境与 socket 通信，支持 PPO / SAC 训练、迁移和 TensorBoard 监控，覆盖 1v1–25v25 场景</li>
+<li><b>并行仿真：</b>完成 Isaac Lab 攻防环境、观测与随机化配置，支持数十实例并行 rollout 及 GPU 集群部署；实现 ACMI 2.2 遥测与 Tacview 回放，贯通数据采集、训练与基线评测</li>
+</ul>
+    </div>
+
+    <div class="entry breakable">
+      <div class="entry-head">
+        <div class="entry-org">中国科学院自动化研究所 <span class="role">｜ 赵冬斌（IEEE Fellow）团队 · 算法实习生</span></div>
+        <div class="entry-date">2020.03 – 2022.03</div>
+      </div>
+      <div class="entry-sub">RL 表征学习与分布式训练 <span class="tag">｜ QIARL · SMAC / Procgen · learner–actor</span></div>
+<ul>
+<li><b>算法研究：</b>基于 Q-π 无关状态抽象设计 QIARL，聚合相似 Q 值状态以抑制背景噪声；复现 DBC / CURL / DeepMDP，完成 PyTorch / TensorFlow 验证，在 Procgen 200 关训练设定下泛化性能优于 PPO 基线</li>
+<li><b>分布式训练：</b>基于 ZeroMQ、多进程和共享内存自研 learner–actor 架构并迁移至 Ray / RLlib，<span class="metric">并行采样吞吐较单机提升一个数量级</span>；基于 PyMARL / PyMARL2 搭建 SMAC 训练评测流程，复现 QPLEX / RODE / SMIX</li>
+<li><b>NeurIPS AIcrowd Procgen 强化学习挑战赛</b>：负责 Ray / RLlib 训练框架改造、RAD 数据增强及 12 个 Procgen 环境调参（4×V100）；<span class="metric">7/82，高校第一</span></li>
+<li><b>论文成果：</b>QIARL 以第一作者发表于 ICICIP 2021；扩展方法 SCQRL 发表于 IEEE TCDS（2023，合著）</li>
+</ul>
+    </div>
+
+  </div>
+
+  <!-- ============ 其他学术成果 ============ -->
+  <div class="section">
+    <div class="section-title">论文与竞赛</div>
+    <div class="paper"><span class="venue">[ICML 2026]</span> Escaping the Likelihood Trap：长文本图像描述的集合级强化学习（Geo-RL），学生一作</div>
+    <div class="paper"><span class="venue">[TNNLS Under Review]</span> PVM：面向长链路 Coding Agent 的终局监督前缀价值模型，独立完成</div>
+    <div class="paper"><span class="venue">[SCI]</span> IEEE Systems, Man, and Cybernetics Magazine（2026，一作）、IEEE Transactions on Cognitive and Developmental Systems（2023，SCQRL）、Aerospace Science and Technology；另有 Guidance, Navigation and Control（ESCI）等论文</div>
+    <div class="paper"><span class="venue">[会议]</span> ICICIP 2021：Learning Representation with Q-irrelevance Abstraction for Reinforcement Learning（QIARL），一作</div>
+    <div class="paper"><span class="venue">[竞赛]</span> 空军“无人争锋”挑战赛仿真赛：2V2 对抗优胜奖（2023），<span class="metric">非军事高校第一</span></div>
+  </div>
+
+  <!-- ============ 专业技能 ============ -->
+  <div class="section">
+    <div class="section-title">专业技能</div>
+    <ul style="margin:0;padding-left:5mm;">
+      <li><b>RL 训练：</b>PyTorch、TRL、LoRA；SFT / 拒绝采样微调、PPO / GRPO / DAPO；奖励设计、价值模型与信用分配</li>
+      <li><b>Agent：</b>Planner–Executor、混合 RAG、Function Calling；Coding Agent 轨迹构造与 SWE-bench-Lite 评测</li>
+      <li><b>工程 / Infra：</b>vLLM 张量并行推理、Ray / RLlib、ZeroMQ 分布式采样、Isaac Lab 并行仿真、GPU 集群部署</li>
+      <li><b>其他：</b>SolidWorks / Blender / 3D 打印，四旋翼无人机集群软硬件；德语 A1；乒乓球（北航校队，北京市 1650 积分）</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>
